@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.6.1](https://github.com/jamestelfer/imds-broker/compare/v0.6.0...v0.6.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency goreleaser to v2.20.3 ([#69](https://github.com/jamestelfer/imds-broker/issues/69)) ([09c49da](https://github.com/jamestelfer/imds-broker/commit/09c49da927735e74a8af4cda63a9944925db7baf))
+* **deps:** update github actions ([#65](https://github.com/jamestelfer/imds-broker/issues/65)) ([43e047d](https://github.com/jamestelfer/imds-broker/commit/43e047d6f3897936416a78f696c54c5fe0929540))
+* **deps:** update go dependencies ([#70](https://github.com/jamestelfer/imds-broker/issues/70)) ([555258f](https://github.com/jamestelfer/imds-broker/commit/555258f30319656a534d723e193d8bc934528b92))
+* **deps:** update go dependencies ([#72](https://github.com/jamestelfer/imds-broker/issues/72)) ([16df0d1](https://github.com/jamestelfer/imds-broker/commit/16df0d123ee0b5c195ac233a868bfd6887230b67))
+* **deps:** update jdx/mise-action action to v5.4.0 ([#73](https://github.com/jamestelfer/imds-broker/issues/73)) ([ee353a7](https://github.com/jamestelfer/imds-broker/commit/ee353a796492798d7582e1d6af57cb669e8e7aee))
+
 ## [0.6.0](https://github.com/jamestelfer/imds-broker/compare/v0.5.2...v0.6.0) (2026-11-17)
 
 
