@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.3](https://github.com/jamestelfer/imds-broker/compare/v0.6.2...v0.6.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update go dependencies ([#79](https://github.com/jamestelfer/imds-broker/issues/79)) ([0e2b885](https://github.com/jamestelfer/imds-broker/commit/0e2b885bc343a9f1f543134005fa4e62b4b34464))
+* **deps:** update go dependencies ([#82](https://github.com/jamestelfer/imds-broker/issues/82)) ([483d7cc](https://github.com/jamestelfer/imds-broker/commit/483d7ccde0a18559fe024f56da041f92269bee86))
+* **deps:** update jdx/mise-action action to v5.6.0 ([#80](https://github.com/jamestelfer/imds-broker/issues/80)) ([102d8d5](https://github.com/jamestelfer/imds-broker/commit/102d8d5688c0793c5d9be2d1b16aa390c97003ef))
+* **deps:** update mise packages ([#83](https://github.com/jamestelfer/imds-broker/issues/83)) ([90fadc9](https://github.com/jamestelfer/imds-broker/commit/90fadc9e34d04524c03f138f02a0f24843941a02))
+
 ## [0.6.2](https://github.com/jamestelfer/imds-broker/compare/v0.6.1...v0.6.2) (2026-12-12)
 
 
