@@ -5,6 +5,6 @@ binstaller = "github:binary-install/binstaller"
 go = "1.27.5"
 golangci-lint = "2.16.0"
 goreleaser = "2.20.6"
-just = "1.59.0"
+just = "1.60.0"
 node = "26"
 binstaller = { version = "0.12.0", rename_exe = "binst" }
